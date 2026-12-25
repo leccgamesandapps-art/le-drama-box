@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LE DRAMA BOX — Public Domain & Open Source Dramas</title>
+  <meta name="description" content="LE DRAMA BOX — Free public domain and open-licensed dramas, series & films. Watch legally forever." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-le">LE</span>
+        <span class="logo-text">DRAMA BOX</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#featured">Featured</a>
+        <a href="#series">Series</a>
+        <a href="#categories">Categories</a>
+        <a href="#about">About</a>
+      </nav>
+      <div class="nav-right">
+        <span class="pd-badge">100% Public Domain / Open</span>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home">Home</a>
+    <a href="#featured">Featured</a>
+    <a href="#series">Series</a>
+    <a href="#categories">Categories</a>
+    <a href="#about">About</a>
+  </div>
+
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tag">Public Domain • Open Source • Free Forever</p>
+      <h1>LE DRAMA BOX</h1>
+      <p class="hero-sub">
+        Real public domain dramas, classic anthology series, and open-licensed films.
+        No ads. No subscription. No copyright traps.
+      </p>
+      <div class="hero-buttons">
+        <a href="#featured" class="btn btn-primary">Watch Free Dramas</a>
+        <a href="#series" class="btn btn-outline">Browse Series</a>
+      </div>
+    </div>
+    <div class="scroll-indicator"><span></span></div>
+  </section>
+
+  <div class="filter-bar">
+    <div class="container filter-inner">
+      <input type="text" id="searchInput" placeholder="Search titles..." class="search-input" />
+      <div class="filter-chips" id="filterChips">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="Drama">Drama</button>
+        <button class="chip" data-filter="Horror">Horror</button>
+        <button class="chip" data-filter="Anthology">Anthology</button>
+        <button class="chip" data-filter="Animation">Animation</button>
+        <button class="chip" data-filter="Sci-Fi">Sci-Fi</button>
+        <button class="chip" data-filter="Silent">Silent</button>
+      </div>
+    </div>
+  </div>
+
+  <section class="section featured" id="featured">
+    <div class="container">
+      <div class="section-header">
+        <h2>Featured Public Domain</h2>
+        <p>Classic dramas & films free to watch, share & remix</p>
+      </div>
+      <div class="drama-grid" id="dramaGrid"></div>
+    </div>
+  </section>
+
+  <section class="section series" id="series">
+    <div class="container">
+      <div class="section-header">
+        <h2>Public Domain Series</h2>
+        <p>Classic anthology & serial dramas</p>
+      </div>
+      <div class="series-grid" id="seriesGrid"></div>
+    </div>
+  </section>
+
+  <section class="section categories" id="categories">
+    <div class="container">
+      <div class="section-header">
+        <h2>Browse by Mood</h2>
+        <p>Find your next free watch</p>
+      </div>
+      <div class="category-grid">
+        <div class="category-card" data-cat="Drama"><div class="cat-icon">🎭</div><h3>Drama</h3><p>Emotional stories that stay with you</p></div>
+        <div class="category-card" data-cat="Horror"><div class="cat-icon">👻</div><h3>Horror</h3><p>Classic terror, free forever</p></div>
+        <div class="category-card" data-cat="Anthology"><div class="cat-icon">📚</div><h3>Anthology</h3><p>Episode-by-episode chills</p></div>
+        <div class="category-card" data-cat="Animation"><div class="cat-icon">✨</div><h3>Animation</h3><p>Open & artistic animated works</p></div>
+        <div class="category-card" data-cat="Silent"><div class="cat-icon">🎬</div><h3>Silent Era</h3><p>The birth of cinema</p></div>
+        <div class="category-card" data-cat="Sci-Fi"><div class="cat-icon">🚀</div><h3>Sci-Fi</h3><p>Futures from the past</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section about" id="about">
+    <div class="container about-content">
+      <div class="about-text">
+        <h2>About LE DRAMA BOX</h2>
+        <p>
+          LE DRAMA BOX only features works that are <strong>public domain</strong> in the United States
+          or released under open licenses (CC0 / Creative Commons).
+        </p>
+        <p>
+          Sources include Internet Archive, official public domain releases, and filmmakers who dedicated
+          their work to the commons (like Nina Paley’s <em>Sita Sings the Blues</em>).
+        </p>
+        <p class="legal-note">
+          Always verify the status for your country. Some music tracks inside older films may still have separate rights.
+        </p>
+        <div class="about-stats">
+          <div class="stat"><span class="stat-num">PD</span><span class="stat-label">Only</span></div>
+          <div class="stat"><span class="stat-num">0$</span><span class="stat-label">Cost</span></div>
+          <div class="stat"><span class="stat-num">∞</span><span class="stat-label">Watch</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-le">LE</span>
+        <span class="logo-text">DRAMA BOX</span>
+      </div>
+      <p class="footer-copy">© 2026 LE DRAMA BOX • Powered by Public Domain & Open Culture</p>
+      <p class="footer-tag">All titles linked are free to watch via Internet Archive or official open releases</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="playerModal">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose">×</button>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <div class="modal-actions">
+        <a id="modalWatch" href="#" target="_blank" rel="noopener" class="btn btn-primary">Watch Free</a>
+        <button class="btn btn-outline" id="modalCloseBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
